@@ -1,7 +1,7 @@
 # Burnr Design Docs
 
 Welcome to the Burnr wiki!
-[Burnr Live]()
+[Burnr Live](https://burnr-wccn.onrender.com/)
 
 * [Feature List](https://github.com/Asyan77/FlickrFSP/wiki/Feature-List)
 * [Schema](schema)
